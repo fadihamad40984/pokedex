@@ -1,0 +1,17 @@
+{
+  "name": "pokedex",
+  "version": "1.0.0",
+  "type": "module",
+ "scripts": {
+  "build": "npx tsc",
+  "start": "node dist/main.js",
+  "dev": "npx tsc && node dist/main.js",
+  "test": "vitest --run"
+}
+,
+  "devDependencies": {
+    "@types/node": "^20.x.x",
+    "typescript": "^5.x.x",
+    "vitest": "^4.0.18"
+  }
+}
